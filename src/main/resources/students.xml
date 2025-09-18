@@ -1,0 +1,37 @@
+<students>
+    <student>
+        <id>1</id>
+        <name>Alice</name>
+        <course>Computer Science</course>
+    </student>
+    <student>
+        <id>2</id>
+        <name>Bob</name>
+        <course>Mathematics</course>
+    </student>
+    <student>
+        <id>3</id>
+        <name>Charlie</name>
+        <course>Physics</course>
+    </student>
+    <student>
+        <id>4</id>
+        <name>Sabin</name>
+        <course>Computer Science</course>
+    </student>
+    <student>
+        <id>5</id>
+        <name>Mukunda</name>
+        <course>Physics</course>
+    </student>
+    <student>
+        <id>6</id>
+        <name>Birat</name>
+        <course>Mathematics</course>
+    </student>
+    <student>
+        <id>7</id>
+        <name>Tilak</name>
+        <course>Agriculture</course>
+    </student>
+</students>
